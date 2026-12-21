@@ -1,2 +1,2 @@
 # COMPTE-RENDU
-Comptes rendus des travaux pratiques de TECHNOLOGIE INTERNET
+Comptes rendus des travaux pratiques des Applications client serveur et Web
